@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#09090b;color:#e4e4e7;font-family:var(--font-sans)}
+body::before{content:'';position:fixed;inset:0;z-index:-1;background-image:radial-gradient(#3f3f46 1px,transparent 1px);background-size:24px 24px;opacity:.5;animation:drift 40s linear infinite}
+@keyframes drift{to{background-position:24px 24px}}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}}
+@layer components{
+.card{@apply rounded-xl border border-white/10 bg-[#18181b]/80 backdrop-blur p-5}
+.btn{@apply inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-400}
+.btn-p{@apply bg-emerald-400 text-black border-emerald-400 hover:bg-emerald-300}
+.badge{@apply font-mono text-xs rounded border border-white/10 bg-white/5 px-2 py-0.5 text-zinc-300}
+.inp{@apply w-full rounded-lg border border-white/10 bg-black/40 px-3 py-2 text-sm focus:border-emerald-400 outline-none}}
